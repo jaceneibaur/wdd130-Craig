@@ -1,3 +1,7 @@
+body {
+    background-color: #f8d929;
+}
+
 #wrapper {
     width: 1200px;
     margin-left: 25px;
@@ -7,11 +11,10 @@
     border-radius: 25px;
     padding: 10px;
     background-image: url(../images/background.webp);
-}
-
-header {
     color: white;
 }
+
+header {}
 
 header img {
     width: 300px;
