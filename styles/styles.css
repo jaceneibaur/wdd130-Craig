@@ -1,0 +1,30 @@
+#wrapper {
+    width: 1200px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin: 0 auto;
+    border: 5px solid black;
+    border-radius: 25px;
+    padding: 10px;
+    background-image: url(../images/background.webp);
+}
+
+header {
+    color: white;
+}
+
+header img {
+    width: 300px;
+}
+
+#headquarters img {
+    width: 200px;
+}
+
+#lovemuffin img {
+    width: 200px;
+}
+
+#agentofmonth img {
+    width: 200px;
+}
