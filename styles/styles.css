@@ -14,13 +14,62 @@ body {
     color: white;
 }
 
+header {
+    display: grid;
+    grid-template-rows: 2;
+    justify-content: center;
+    font-size: 25px;
+    color: #7505a7;
+}
 
 header img {
-    width: 300px;
+    width: 400px;
+    justify-self: center;
+    margin-bottom: -25px;
+}
+
+header h2 {
+    background-color: #f8d929;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+nav {
+    background-color: #f8d929;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    margin-left: -25px;
+    margin-right: -25px;
+    height: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    width: 200px;
+}
+
+nav a:hover {
+    background-color: #7505a7;
+    color: #f8d929;
+    border-radius: 5px;
+    height: 35px;
+    align-content: center;
+}
+
+#headquarters {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin: 20px;
+    font-size: 20px;
+    padding: 10px;
 }
 
 #headquarters img {
-    width: 200px;
+    width: 400px;
 }
 
 #lovemuffin img {
