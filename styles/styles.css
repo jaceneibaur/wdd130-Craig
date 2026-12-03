@@ -64,7 +64,7 @@ nav a:hover {
     display: grid;
     grid-template-columns: 1fr 2fr;
     margin: 20px;
-    font-size: 20px;
+    font-size: 25px;
     padding: 10px;
 }
 
@@ -72,8 +72,30 @@ nav a:hover {
     width: 400px;
 }
 
+#headquarters p {
+    margin: 50px;
+}
+
+#lovemuffin {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin: 20px;
+    font-size: 25px;
+    padding: 10px;
+}
+
 #lovemuffin img {
-    width: 200px;
+    width: 300px;
+}
+
+#lovemuffin p {
+    margin: 50px;
+    align-self: center;
+}
+
+#agentofmonth {
+    display: grid;
+
 }
 
 #agentofmonth img {
