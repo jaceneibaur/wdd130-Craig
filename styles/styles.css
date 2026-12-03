@@ -94,10 +94,20 @@ nav a:hover {
 }
 
 #agentofmonth {
-    display: grid;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
 
+#agentofmonth h2 {
+    font-size: 35px;
 }
 
 #agentofmonth img {
-    width: 200px;
+    width: 300px;
+}
+
+#agentofmonth p {
+    font-size: 25px;
+    text-align: left;
 }
